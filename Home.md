@@ -10,4 +10,4 @@
 ***
 **issues**
 ***
-`1. Cant Find First Challenge`
+`1. Cant select images`
