@@ -1,6 +1,6 @@
 **Update Page**
 ***
-`1. Adding Second Challenge`
+`1. Added Second Challenge`
 
 
 
@@ -10,4 +10,3 @@
 ***
 **issues**
 ***
-`1. Cant select images`
