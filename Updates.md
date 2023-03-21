@@ -1,7 +1,7 @@
 **Update Page**
 ***
 `1. Added Second Challenge`
-`1. changed link of > READACTED`
+`2. changed link of Readacted`
 
 
 
